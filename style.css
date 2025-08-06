@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.home{
+    background-color: antiquewhite;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: space-between;
+     background-color: #061c2a;
+     color: white;
+   
+}
+.navbar{
+    display: flex;
+   gap: 300px;
+    align-items: center;
+    padding: 20px;
+}
+.nav-links{
+    display: flex;
+    gap: 10px;
+    font-family: "Intel One Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+ 
+  
+}
+.nav-links a{
+    color: black;
+    font-size: 16px;
+    color: white;
+}
+.nav-links a:hover{
+    color: #00e1ff;
+}
+.home-details{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 140px;
+}
+.logo-design{
+     font-family: "Tagesschrift", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 35px;
+}
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: white; 
+  padding: 10px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background-color: white; 
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+.about-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+.about-box {
+  background-color: #0d2f44;
+  padding: 40px;
+  border-radius: 10px;
+  font-family: "Intel One Mono", monospace;
+  color: white;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+.about-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+.about-box {
+  background-color: #0d2f44;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  margin-bottom: 210px;
+}
+
+.about-box h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.about-box p {
+  font-size: 18px;
+  line-height: 1.6;
+}
